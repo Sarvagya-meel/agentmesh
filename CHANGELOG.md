@@ -7,6 +7,8 @@ Conventional Commits to decide release notes and version movement.
 
 ## Unreleased
 
+## v0.1.2 - 2026-12-25
+
 ## v0.1.2 - 2026-12-24
 
 ## v0.1.2 - 2026-12-23
